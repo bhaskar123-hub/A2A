@@ -1,0 +1,7 @@
+langgraph
+langchain-groq
+langchain-core
+python-dotenv
+# A2A server dependencies
+a2a-sdk[http-server]
+uvicorn

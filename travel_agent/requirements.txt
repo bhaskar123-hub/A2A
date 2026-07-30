@@ -1,0 +1,22 @@
+# ---------------------------------------------------------------
+# Travel Agent dependencies
+# ---------------------------------------------------------------
+
+# Google ADK — orchestrator framework
+# Provides: Agent, LlmAgent, Runner, InMemorySessionService
+google-adk
+
+# LiteLLM — lets ADK talk to non-Google LLMs (Groq in our case)
+# Used inside core/agent.py as: LiteLlm(model="groq/llama-3.3-70b-versatile")
+litellm
+
+# A2A SDK — client side only (no [http-server] extra needed here)
+# Used in core/tools.py to send tasks to Flight and Hotel servers
+# Used in core/discovery.py to fetch Agent Cards
+a2a-sdk
+
+# Async HTTP client — used by A2ACardResolver to fetch Agent Cards
+httpx
+
+# Loads GROQ_API_KEY from .env
+python-dotenv
